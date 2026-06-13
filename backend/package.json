@@ -1,0 +1,21 @@
+{
+  "name": "mini-project-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "ethers": "^6.15.0",
+    "express": "^5.1.0",
+    "mongoose": "^8.19.1",
+    "nodemailer": "^7.0.10",
+    "solc": "^0.8.30",
+    "twilio": "^5.10.0",
+    "zod": "^4.1.12"
+  }
+}
